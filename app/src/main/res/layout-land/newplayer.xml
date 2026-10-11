@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="20dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guia15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.15" />
+
+        <ImageView
+            android:id="@+id/user"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="Usuario"
+            android:scaleType="fitCenter"
+            android:src="@drawable/user"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/espacioIcono1"
+            app:layout_constraintVertical_chainStyle="spread"
+            app:layout_constraintVertical_weight="1" />
+
+        <Space
+            android:id="@+id/espacioIcono1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/user"
+            app:layout_constraintBottom_toTopOf="@id/espacioIcono2"
+            app:layout_constraintVertical_weight="2" />
+
+        <Space
+            android:id="@+id/espacioIcono2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/espacioIcono1"
+            app:layout_constraintBottom_toTopOf="@id/iconCamera"
+            app:layout_constraintVertical_weight="0.5" />
+
+        <ImageView
+            android:id="@+id/iconCamera"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="Cámara"
+            android:scaleType="fitCenter"
+            android:src="@drawable/camera"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/espacioIcono2"
+            app:layout_constraintBottom_toTopOf="@id/espacioIcono3"
+            app:layout_constraintVertical_weight="1" />
+
+        <Space
+            android:id="@+id/espacioIcono3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/iconCamera"
+            app:layout_constraintBottom_toTopOf="@id/iconPhone"
+            app:layout_constraintVertical_weight="0.5" />
+
+        <ImageView
+            android:id="@+id/iconPhone"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="Teléfono"
+            android:scaleType="fitCenter"
+            android:src="@drawable/phone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/espacioIcono3"
+            app:layout_constraintBottom_toTopOf="@id/espacioIcono4"
+            app:layout_constraintVertical_weight="1" />
+
+        <Space
+            android:id="@+id/espacioIcono4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/iconPhone"
+            app:layout_constraintBottom_toTopOf="@id/iconEmail"
+            app:layout_constraintVertical_weight="0.5" />
+
+        <ImageView
+            android:id="@+id/iconEmail"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="Correo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/mail"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/guia15"
+            app:layout_constraintTop_toBottomOf="@id/espacioIcono4"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintVertical_weight="1" />
+
+        <EditText
+            android:id="@+id/name"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:hint="Name"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/phoneticName"
+            app:layout_constraintVertical_chainStyle="spread"
+            app:layout_constraintVertical_weight="1" />
+
+        <EditText
+            android:id="@+id/phoneticName"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:hint="Phonetic name"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/name"
+            app:layout_constraintBottom_toTopOf="@id/nickname"
+            app:layout_constraintVertical_weight="1" />
+
+        <EditText
+            android:id="@+id/nickname"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:hint="Nickname"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/phoneticName"
+            app:layout_constraintBottom_toTopOf="@id/photo"
+            app:layout_constraintVertical_weight="1" />
+
+        <ImageView
+            android:id="@+id/photo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="Foto"
+            android:scaleType="fitCenter"
+            android:src="@drawable/mbappe"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toStartOf="@id/changePhoto"
+            app:layout_constraintTop_toBottomOf="@id/nickname"
+            app:layout_constraintBottom_toTopOf="@id/phone"
+            app:layout_constraintHorizontal_chainStyle="spread"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintVertical_weight="2" />
+
+        <Button
+            android:id="@+id/changePhoto"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="CHANGE"
+            app:layout_constraintStart_toEndOf="@id/photo"
+            app:layout_constraintEnd_toStartOf="@id/espacioFoto"
+            app:layout_constraintTop_toBottomOf="@id/nickname"
+            app:layout_constraintBottom_toTopOf="@id/phone"
+            app:layout_constraintHorizontal_weight="1" />
+
+        <Space
+            android:id="@+id/espacioFoto"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toEndOf="@id/changePhoto"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/nickname"
+            app:layout_constraintBottom_toTopOf="@id/phone"
+            app:layout_constraintHorizontal_weight="1.5" />
+
+        <EditText
+            android:id="@+id/phone"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:hint="Phone"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/photo"
+            app:layout_constraintBottom_toTopOf="@id/spinner"
+            app:layout_constraintVertical_weight="1" />
+
+        <Spinner
+            android:id="@+id/spinner"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/phone"
+            app:layout_constraintBottom_toTopOf="@id/email"
+            app:layout_constraintVertical_weight="0.5" />
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:hint="E-mail"
+            app:layout_constraintStart_toEndOf="@id/guia15"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spinner"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintVertical_weight="1" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
