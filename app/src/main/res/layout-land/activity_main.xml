@@ -19,11 +19,16 @@
             android:layout_height="wrap_content"
             android:gravity="center">
 
+
             <Button
                 android:id="@+id/btnPlay"
                 android:layout_width="300dp"
                 android:layout_height="wrap_content"
                 android:text="PLAY"/>
+
+            <Space
+                android:layout_width="15dp"
+                android:layout_height="match_parent"/>
 
             <Button
                 android:id="@+id/btnNewPlayer"
@@ -32,6 +37,10 @@
                 android:text="NEW PLAYER"/>
 
         </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="15dp"/>
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -43,6 +52,10 @@
             android:layout_width="300dp"
             android:layout_height="wrap_content"
             android:text="PREFERENCES"/>
+
+        <Space
+            android:layout_width="15dp"
+            android:layout_height="match_parent"/>
 
         <Button
             android:id="@+id/btnAbout"
